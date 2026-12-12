@@ -1,0 +1,83 @@
+// =============================================================================
+// File: dax_measures.dax
+// Purpose: Standardized DAX Measures for Sales Performance Dashboard
+// Matches Oracle SQL (VW_KPI_SUMMARY) & Python (compute_business_kpis) <= 0.1%
+// =============================================================================
+
+// 1. KPI 1: Total Net Sales (Revenue)
+Total Net Sales =
+SUM(FACT_SALES[net_sales_amount])
+
+// 2. Total Gross Sales (Before Discounts)
+Total Gross Sales =
+SUM(FACT_SALES[gross_amount])
+
+// 3. KPI 2a: Total Gross Profit
+Total Gross Profit =
+SUM(FACT_SALES[gross_profit])
+
+// 4. KPI 2b: Gross Margin %
+Gross Margin % =
+DIVIDE([Total Gross Profit], [Total Net Sales], 0)
+
+// 5. KPI 3: Total Completed Orders (Distinct non-return transactions)
+Total Completed Orders =
+CALCULATE(
+    DISTINCTCOUNT(FACT_SALES[transaction_id]),
+    FACT_SALES[is_return] = "N"
+)
+
+// 6. KPI 4: Average Order Value (AOV)
+Average Order Value =
+DIVIDE(
+    CALCULATE([Total Net Sales], FACT_SALES[is_return] = "N"),
+    [Total Completed Orders],
+    0
+)
+
+// 7. KPI 5: Total Net Units Sold
+Total Net Units Sold =
+SUM(FACT_SALES[quantity])
+
+// 8. KPI 6: Return Rate %
+Return Rate % =
+DIVIDE(
+    CALCULATE(
+        DISTINCTCOUNT(FACT_SALES[transaction_id]),
+        FACT_SALES[is_return] = "Y"
+    ),
+    DISTINCTCOUNT(FACT_SALES[transaction_id]),
+    0
+)
+
+// 9. Month-over-Month (MoM) Net Sales Growth %
+Previous Month Net Sales =
+CALCULATE(
+    [Total Net Sales],
+    DATEADD(DIM_DATE[full_date], -1, MONTH)
+)
+
+MoM Sales Growth % =
+DIVIDE(
+    [Total Net Sales] - [Previous Month Net Sales],
+    [Previous Month Net Sales],
+    BLANK()
+)
+
+// 10. Dynamic Product Rank (for Top 10 Products Verification)
+Product Revenue Rank =
+IF(
+    HASONEVALUE(DIM_PRODUCT[product_name]),
+    RANKX(
+        ALLSELECTED(DIM_PRODUCT[product_name]),
+        [Total Net Sales],
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+// 11. Top 10 Products Filter Measure (Set = 1 in Visual-Level Filter)
+Is Top 10 Product =
+IF([Product Revenue Rank] <= 10, 1, 0)
+

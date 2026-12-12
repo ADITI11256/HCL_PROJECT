@@ -1,0 +1,58 @@
+project:
+  name: "Sales Performance Dashboard – Retail and E-commerce Analytics"
+  version: "1.0.0"
+  author: "B.Tech Data Analytics Project"
+
+paths:
+  raw_data: "data/raw/raw_retail_transactions.csv"
+  curated_data: "data/processed/curated_sales_clean.csv"
+  processed_dir: "data/processed"
+  quarantine_data: "data/quarantine/quarantine_records.csv"
+  reconciliation_dir: "data/reconciliation"
+  powerbi_export: "data/reconciliation/powerbi_export_summary.csv"
+  reconciliation_report_csv: "data/reconciliation/reconciliation_report.csv"
+  reconciliation_report_md: "data/reconciliation/reconciliation_report.md"
+  dq_report_md: "docs/04_data_quality_report.md"
+  images_dir: "docs/images"
+  local_db_fallback: "data/local_oracle_sim.db"
+
+data_generation:
+  random_seed: 42
+  num_base_transactions: 12000
+  start_date: "2024-01-01"
+  end_date: "2025-12-31"
+  anomaly_rates:
+    null_rate: 0.035
+    duplicate_rate: 0.020
+    invalid_date_rate: 0.025
+    mixed_date_format_rate: 0.120
+    legitimate_return_rate: 0.035
+    corrupted_negative_rate: 0.015
+
+validation:
+  date_formats:
+    - "%Y-%m-%d"
+    - "%d/%m/%Y"
+    - "%m-%d-%Y"
+    - "%d-%b-%Y"
+    - "%Y/%m/%d"
+  min_valid_date: "2020-01-01"
+  max_valid_date: "2026-12-31"
+  valid_regions:
+    - "North"
+    - "South"
+    - "East"
+    - "West"
+    - "Central"
+  valid_channels:
+    - "Retail Store"
+    - "E-Commerce"
+  valid_statuses:
+    - "Completed"
+    - "Returned"
+    - "Cancelled"
+
+reconciliation:
+  tolerance_pct: 0.10  # Maximum allowed variance (0.1%) across CSV, Oracle, Power BI
+  target_currency: "USD"
+

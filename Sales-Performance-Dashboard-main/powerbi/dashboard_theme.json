@@ -1,0 +1,43 @@
+{
+  "name": "Retail & E-Commerce Analytics Corporate Theme",
+  "dataColors": [
+    "#1B4F72",
+    "#2E86C1",
+    "#E67E22",
+    "#1E8449",
+    "#8E44AD",
+    "#C0392B",
+    "#16A085",
+    "#5D6D7E"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#1B4F72",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    }
+  }
+}
+

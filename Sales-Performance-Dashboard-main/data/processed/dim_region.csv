@@ -1,0 +1,7 @@
+region_key,region_code,region_name,state_province,country
+1,REG-C,Central,Colorado,USA
+2,REG-E,East,New York,USA
+3,REG-N,North,Illinois,USA
+4,REG-S,South,Texas,USA
+5,REG-UNK,Unknown,Unknown,USA
+6,REG-W,West,California,USA

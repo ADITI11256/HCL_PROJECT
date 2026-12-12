@@ -1,0 +1,1801 @@
+customer_key,customer_id,customer_segment,acquisition_channel
+1,CUST-1001,Corporate,E-Commerce
+2,CUST-1002,Corporate,E-Commerce
+3,CUST-1003,Consumer,E-Commerce
+4,CUST-1004,Consumer,E-Commerce
+5,CUST-1005,Consumer,E-Commerce
+6,CUST-1006,VIP,Retail Store
+7,CUST-1007,Consumer,E-Commerce
+8,CUST-1008,Consumer,E-Commerce
+9,CUST-1009,Consumer,E-Commerce
+10,CUST-1010,Corporate,E-Commerce
+11,CUST-1011,Consumer,Retail Store
+12,CUST-1012,VIP,Retail Store
+13,CUST-1013,Consumer,E-Commerce
+14,CUST-1014,Consumer,E-Commerce
+15,CUST-1015,VIP,Retail Store
+16,CUST-1016,Corporate,E-Commerce
+17,CUST-1017,VIP,E-Commerce
+18,CUST-1018,Consumer,E-Commerce
+19,CUST-1019,Consumer,Retail Store
+20,CUST-1020,Corporate,Retail Store
+21,CUST-1021,VIP,Retail Store
+22,CUST-1022,Consumer,Retail Store
+23,CUST-1023,Consumer,E-Commerce
+24,CUST-1024,VIP,E-Commerce
+25,CUST-1025,Consumer,Retail Store
+26,CUST-1026,Corporate,Retail Store
+27,CUST-1027,Consumer,Retail Store
+28,CUST-1028,Corporate,Retail Store
+29,CUST-1029,Consumer,Retail Store
+30,CUST-1030,Consumer,Retail Store
+31,CUST-1031,Consumer,E-Commerce
+32,CUST-1032,Corporate,Retail Store
+33,CUST-1033,VIP,Retail Store
+34,CUST-1034,Corporate,E-Commerce
+35,CUST-1035,VIP,E-Commerce
+36,CUST-1036,VIP,Retail Store
+37,CUST-1037,Consumer,E-Commerce
+38,CUST-1038,Consumer,Retail Store
+39,CUST-1039,Consumer,E-Commerce
+40,CUST-1040,Consumer,Retail Store
+41,CUST-1041,Consumer,E-Commerce
+42,CUST-1042,Consumer,E-Commerce
+43,CUST-1043,Consumer,E-Commerce
+44,CUST-1044,VIP,Retail Store
+45,CUST-1045,Consumer,E-Commerce
+46,CUST-1046,VIP,E-Commerce
+47,CUST-1047,Consumer,Retail Store
+48,CUST-1048,Consumer,E-Commerce
+49,CUST-1049,VIP,E-Commerce
+50,CUST-1050,Consumer,E-Commerce
+51,CUST-1051,Consumer,E-Commerce
+52,CUST-1052,Corporate,E-Commerce
+53,CUST-1053,VIP,E-Commerce
+54,CUST-1054,Consumer,Retail Store
+55,CUST-1055,VIP,E-Commerce
+56,CUST-1056,Consumer,E-Commerce
+57,CUST-1057,Consumer,E-Commerce
+58,CUST-1058,Consumer,Retail Store
+59,CUST-1059,Consumer,E-Commerce
+60,CUST-1060,Consumer,E-Commerce
+61,CUST-1061,VIP,Retail Store
+62,CUST-1062,Corporate,E-Commerce
+63,CUST-1063,Corporate,Retail Store
+64,CUST-1064,VIP,Retail Store
+65,CUST-1065,Consumer,E-Commerce
+66,CUST-1066,VIP,E-Commerce
+67,CUST-1067,Corporate,Retail Store
+68,CUST-1068,Consumer,E-Commerce
+69,CUST-1069,Consumer,Retail Store
+70,CUST-1070,Corporate,E-Commerce
+71,CUST-1071,Corporate,E-Commerce
+72,CUST-1072,Corporate,E-Commerce
+73,CUST-1073,Consumer,Retail Store
+74,CUST-1074,Consumer,E-Commerce
+75,CUST-1075,Consumer,Retail Store
+76,CUST-1076,Consumer,E-Commerce
+77,CUST-1077,Corporate,E-Commerce
+78,CUST-1078,Corporate,Retail Store
+79,CUST-1079,Corporate,Retail Store
+80,CUST-1080,Consumer,E-Commerce
+81,CUST-1081,Consumer,E-Commerce
+82,CUST-1082,Corporate,E-Commerce
+83,CUST-1083,VIP,Retail Store
+84,CUST-1084,Consumer,E-Commerce
+85,CUST-1085,Corporate,E-Commerce
+86,CUST-1086,Consumer,E-Commerce
+87,CUST-1087,VIP,E-Commerce
+88,CUST-1088,Consumer,Retail Store
+89,CUST-1089,Corporate,E-Commerce
+90,CUST-1090,Consumer,Retail Store
+91,CUST-1091,Corporate,E-Commerce
+92,CUST-1092,VIP,Retail Store
+93,CUST-1093,Consumer,Retail Store
+94,CUST-1094,Consumer,E-Commerce
+95,CUST-1095,Consumer,Retail Store
+96,CUST-1096,Consumer,Retail Store
+97,CUST-1097,Corporate,E-Commerce
+98,CUST-1098,VIP,Retail Store
+99,CUST-1099,VIP,Retail Store
+100,CUST-1100,Consumer,E-Commerce
+101,CUST-1101,Corporate,E-Commerce
+102,CUST-1102,Consumer,E-Commerce
+103,CUST-1103,VIP,E-Commerce
+104,CUST-1104,Consumer,E-Commerce
+105,CUST-1105,VIP,E-Commerce
+106,CUST-1106,Corporate,E-Commerce
+107,CUST-1107,Consumer,E-Commerce
+108,CUST-1108,Corporate,Retail Store
+109,CUST-1109,Consumer,E-Commerce
+110,CUST-1110,Consumer,E-Commerce
+111,CUST-1111,Consumer,Retail Store
+112,CUST-1112,Corporate,Retail Store
+113,CUST-1113,Corporate,E-Commerce
+114,CUST-1114,Consumer,E-Commerce
+115,CUST-1115,Consumer,Retail Store
+116,CUST-1116,Consumer,Retail Store
+117,CUST-1117,Corporate,E-Commerce
+118,CUST-1118,Consumer,Retail Store
+119,CUST-1119,Consumer,E-Commerce
+120,CUST-1120,Consumer,Retail Store
+121,CUST-1121,Consumer,E-Commerce
+122,CUST-1122,VIP,Retail Store
+123,CUST-1123,Consumer,Retail Store
+124,CUST-1124,Corporate,Retail Store
+125,CUST-1125,VIP,Retail Store
+126,CUST-1126,Corporate,Retail Store
+127,CUST-1127,VIP,E-Commerce
+128,CUST-1128,Consumer,Retail Store
+129,CUST-1129,Corporate,Retail Store
+130,CUST-1130,Consumer,Retail Store
+131,CUST-1131,Consumer,Retail Store
+132,CUST-1132,Consumer,E-Commerce
+133,CUST-1133,Unknown,E-Commerce
+134,CUST-1134,Consumer,E-Commerce
+135,CUST-1135,Corporate,E-Commerce
+136,CUST-1136,Consumer,Retail Store
+137,CUST-1137,Consumer,E-Commerce
+138,CUST-1138,Consumer,E-Commerce
+139,CUST-1139,Consumer,E-Commerce
+140,CUST-1140,VIP,Retail Store
+141,CUST-1141,Consumer,Retail Store
+142,CUST-1142,Consumer,Retail Store
+143,CUST-1143,Consumer,Retail Store
+144,CUST-1144,Corporate,E-Commerce
+145,CUST-1145,Corporate,E-Commerce
+146,CUST-1146,Corporate,E-Commerce
+147,CUST-1147,Consumer,Retail Store
+148,CUST-1148,Corporate,E-Commerce
+149,CUST-1149,Consumer,Retail Store
+150,CUST-1150,Corporate,Retail Store
+151,CUST-1151,Consumer,E-Commerce
+152,CUST-1152,Consumer,Retail Store
+153,CUST-1153,Corporate,E-Commerce
+154,CUST-1154,Corporate,E-Commerce
+155,CUST-1155,Consumer,E-Commerce
+156,CUST-1156,Consumer,E-Commerce
+157,CUST-1157,Corporate,E-Commerce
+158,CUST-1158,Consumer,Retail Store
+159,CUST-1159,Consumer,Retail Store
+160,CUST-1160,Consumer,E-Commerce
+161,CUST-1161,Corporate,E-Commerce
+162,CUST-1162,VIP,E-Commerce
+163,CUST-1163,Consumer,E-Commerce
+164,CUST-1164,Corporate,Retail Store
+165,CUST-1165,VIP,E-Commerce
+166,CUST-1166,Consumer,Retail Store
+167,CUST-1167,Corporate,Retail Store
+168,CUST-1168,Consumer,E-Commerce
+169,CUST-1169,VIP,E-Commerce
+170,CUST-1170,Consumer,E-Commerce
+171,CUST-1171,Corporate,Retail Store
+172,CUST-1172,VIP,Retail Store
+173,CUST-1173,Corporate,E-Commerce
+174,CUST-1174,Consumer,E-Commerce
+175,CUST-1175,Corporate,E-Commerce
+176,CUST-1176,VIP,E-Commerce
+177,CUST-1177,Consumer,E-Commerce
+178,CUST-1178,Corporate,Retail Store
+179,CUST-1179,Consumer,Retail Store
+180,CUST-1180,Corporate,E-Commerce
+181,CUST-1181,Corporate,E-Commerce
+182,CUST-1182,Consumer,Retail Store
+183,CUST-1183,Consumer,Retail Store
+184,CUST-1184,Consumer,Retail Store
+185,CUST-1185,VIP,E-Commerce
+186,CUST-1186,VIP,Retail Store
+187,CUST-1187,Corporate,Retail Store
+188,CUST-1188,Consumer,Retail Store
+189,CUST-1189,VIP,E-Commerce
+190,CUST-1190,Corporate,E-Commerce
+191,CUST-1191,Corporate,Retail Store
+192,CUST-1192,VIP,Retail Store
+193,CUST-1193,VIP,E-Commerce
+194,CUST-1194,Corporate,E-Commerce
+195,CUST-1195,Corporate,E-Commerce
+196,CUST-1196,Consumer,Retail Store
+197,CUST-1197,Consumer,Retail Store
+198,CUST-1198,Consumer,E-Commerce
+199,CUST-1199,Corporate,E-Commerce
+200,CUST-1200,Consumer,E-Commerce
+201,CUST-1201,Corporate,Retail Store
+202,CUST-1202,Corporate,E-Commerce
+203,CUST-1203,Consumer,E-Commerce
+204,CUST-1204,Consumer,E-Commerce
+205,CUST-1205,Corporate,Retail Store
+206,CUST-1206,Consumer,Retail Store
+207,CUST-1207,Consumer,Retail Store
+208,CUST-1208,Consumer,E-Commerce
+209,CUST-1209,VIP,E-Commerce
+210,CUST-1210,Corporate,E-Commerce
+211,CUST-1211,Corporate,Retail Store
+212,CUST-1212,Consumer,E-Commerce
+213,CUST-1213,Consumer,Retail Store
+214,CUST-1214,Corporate,Retail Store
+215,CUST-1215,Consumer,E-Commerce
+216,CUST-1216,Consumer,E-Commerce
+217,CUST-1217,Consumer,Retail Store
+218,CUST-1218,Corporate,E-Commerce
+219,CUST-1219,Corporate,Retail Store
+220,CUST-1220,Consumer,E-Commerce
+221,CUST-1221,Consumer,E-Commerce
+222,CUST-1222,Consumer,E-Commerce
+223,CUST-1223,Consumer,E-Commerce
+224,CUST-1224,Consumer,Retail Store
+225,CUST-1225,Consumer,Retail Store
+226,CUST-1226,Corporate,Retail Store
+227,CUST-1227,Consumer,Retail Store
+228,CUST-1228,Corporate,E-Commerce
+229,CUST-1229,Corporate,E-Commerce
+230,CUST-1230,Consumer,Retail Store
+231,CUST-1231,VIP,E-Commerce
+232,CUST-1232,Corporate,Retail Store
+233,CUST-1233,Consumer,E-Commerce
+234,CUST-1234,Corporate,E-Commerce
+235,CUST-1235,Corporate,E-Commerce
+236,CUST-1236,Consumer,Retail Store
+237,CUST-1237,Consumer,E-Commerce
+238,CUST-1238,Consumer,Retail Store
+239,CUST-1239,Corporate,E-Commerce
+240,CUST-1240,Consumer,Retail Store
+241,CUST-1241,Consumer,E-Commerce
+242,CUST-1242,Consumer,Retail Store
+243,CUST-1243,Corporate,E-Commerce
+244,CUST-1244,VIP,Retail Store
+245,CUST-1245,Consumer,E-Commerce
+246,CUST-1246,VIP,Retail Store
+247,CUST-1247,Corporate,E-Commerce
+248,CUST-1248,Consumer,E-Commerce
+249,CUST-1249,VIP,E-Commerce
+250,CUST-1250,Corporate,E-Commerce
+251,CUST-1251,Consumer,E-Commerce
+252,CUST-1252,Consumer,E-Commerce
+253,CUST-1253,VIP,E-Commerce
+254,CUST-1254,Consumer,E-Commerce
+255,CUST-1255,Consumer,Retail Store
+256,CUST-1256,Consumer,E-Commerce
+257,CUST-1257,Consumer,Retail Store
+258,CUST-1258,Consumer,Retail Store
+259,CUST-1259,Corporate,Retail Store
+260,CUST-1260,Consumer,E-Commerce
+261,CUST-1261,Consumer,E-Commerce
+262,CUST-1262,Corporate,E-Commerce
+263,CUST-1263,Consumer,E-Commerce
+264,CUST-1264,Corporate,E-Commerce
+265,CUST-1265,Corporate,E-Commerce
+266,CUST-1266,Corporate,E-Commerce
+267,CUST-1267,Consumer,Retail Store
+268,CUST-1268,Consumer,E-Commerce
+269,CUST-1269,Corporate,E-Commerce
+270,CUST-1270,Consumer,E-Commerce
+271,CUST-1271,Consumer,E-Commerce
+272,CUST-1272,Consumer,Retail Store
+273,CUST-1273,Consumer,E-Commerce
+274,CUST-1274,Corporate,E-Commerce
+275,CUST-1275,Corporate,E-Commerce
+276,CUST-1276,Consumer,Retail Store
+277,CUST-1277,Consumer,E-Commerce
+278,CUST-1278,Consumer,E-Commerce
+279,CUST-1279,Corporate,Retail Store
+280,CUST-1280,Corporate,E-Commerce
+281,CUST-1281,Corporate,Retail Store
+282,CUST-1282,VIP,E-Commerce
+283,CUST-1283,Consumer,Retail Store
+284,CUST-1284,Corporate,E-Commerce
+285,CUST-1285,Consumer,E-Commerce
+286,CUST-1286,Corporate,E-Commerce
+287,CUST-1287,Corporate,E-Commerce
+288,CUST-1288,Consumer,E-Commerce
+289,CUST-1289,Corporate,E-Commerce
+290,CUST-1290,Consumer,E-Commerce
+291,CUST-1291,Consumer,Retail Store
+292,CUST-1292,Consumer,E-Commerce
+293,CUST-1293,VIP,E-Commerce
+294,CUST-1294,Corporate,E-Commerce
+295,CUST-1295,Consumer,Retail Store
+296,CUST-1296,Corporate,E-Commerce
+297,CUST-1297,Consumer,Retail Store
+298,CUST-1298,VIP,E-Commerce
+299,CUST-1299,Corporate,E-Commerce
+300,CUST-1300,Corporate,E-Commerce
+301,CUST-1301,VIP,E-Commerce
+302,CUST-1302,Consumer,Retail Store
+303,CUST-1303,Corporate,Retail Store
+304,CUST-1304,Consumer,Retail Store
+305,CUST-1305,Consumer,E-Commerce
+306,CUST-1306,Consumer,E-Commerce
+307,CUST-1307,VIP,Retail Store
+308,CUST-1308,VIP,Retail Store
+309,CUST-1309,VIP,E-Commerce
+310,CUST-1310,Corporate,Retail Store
+311,CUST-1311,Corporate,E-Commerce
+312,CUST-1312,Consumer,Retail Store
+313,CUST-1313,VIP,E-Commerce
+314,CUST-1314,Consumer,E-Commerce
+315,CUST-1315,VIP,Retail Store
+316,CUST-1316,Corporate,E-Commerce
+317,CUST-1317,Consumer,E-Commerce
+318,CUST-1318,VIP,E-Commerce
+319,CUST-1319,Consumer,Retail Store
+320,CUST-1320,Corporate,Retail Store
+321,CUST-1321,Corporate,Retail Store
+322,CUST-1322,VIP,E-Commerce
+323,CUST-1323,Corporate,E-Commerce
+324,CUST-1324,Corporate,Retail Store
+325,CUST-1325,Consumer,Retail Store
+326,CUST-1326,Consumer,E-Commerce
+327,CUST-1327,Corporate,E-Commerce
+328,CUST-1328,Consumer,E-Commerce
+329,CUST-1329,Consumer,Retail Store
+330,CUST-1330,VIP,E-Commerce
+331,CUST-1331,Corporate,Retail Store
+332,CUST-1332,Consumer,E-Commerce
+333,CUST-1333,Consumer,Retail Store
+334,CUST-1334,Consumer,E-Commerce
+335,CUST-1335,Consumer,E-Commerce
+336,CUST-1336,Consumer,E-Commerce
+337,CUST-1337,Consumer,E-Commerce
+338,CUST-1338,VIP,E-Commerce
+339,CUST-1339,Consumer,E-Commerce
+340,CUST-1340,Consumer,E-Commerce
+341,CUST-1341,Corporate,E-Commerce
+342,CUST-1342,Consumer,E-Commerce
+343,CUST-1343,Consumer,Retail Store
+344,CUST-1344,Consumer,E-Commerce
+345,CUST-1345,VIP,E-Commerce
+346,CUST-1346,Consumer,Retail Store
+347,CUST-1347,Corporate,Retail Store
+348,CUST-1348,Consumer,Retail Store
+349,CUST-1349,Consumer,E-Commerce
+350,CUST-1350,Consumer,E-Commerce
+351,CUST-1351,Corporate,Retail Store
+352,CUST-1352,VIP,E-Commerce
+353,CUST-1353,Consumer,Retail Store
+354,CUST-1354,Consumer,E-Commerce
+355,CUST-1355,VIP,E-Commerce
+356,CUST-1356,VIP,Retail Store
+357,CUST-1357,Consumer,Retail Store
+358,CUST-1358,Consumer,Retail Store
+359,CUST-1359,Consumer,E-Commerce
+360,CUST-1360,Consumer,E-Commerce
+361,CUST-1361,Corporate,Retail Store
+362,CUST-1362,Consumer,Retail Store
+363,CUST-1363,Consumer,Retail Store
+364,CUST-1364,Consumer,Retail Store
+365,CUST-1365,Consumer,Retail Store
+366,CUST-1366,Consumer,E-Commerce
+367,CUST-1367,Consumer,E-Commerce
+368,CUST-1368,Consumer,Retail Store
+369,CUST-1369,Corporate,Retail Store
+370,CUST-1370,Consumer,Retail Store
+371,CUST-1371,Consumer,E-Commerce
+372,CUST-1372,Corporate,E-Commerce
+373,CUST-1373,Corporate,E-Commerce
+374,CUST-1374,Consumer,E-Commerce
+375,CUST-1375,Corporate,E-Commerce
+376,CUST-1376,Consumer,Retail Store
+377,CUST-1377,Consumer,Retail Store
+378,CUST-1378,Consumer,Retail Store
+379,CUST-1379,Corporate,E-Commerce
+380,CUST-1380,Consumer,Retail Store
+381,CUST-1381,VIP,E-Commerce
+382,CUST-1382,Corporate,E-Commerce
+383,CUST-1383,Corporate,E-Commerce
+384,CUST-1384,Corporate,E-Commerce
+385,CUST-1385,Consumer,E-Commerce
+386,CUST-1386,Consumer,Retail Store
+387,CUST-1387,Consumer,Retail Store
+388,CUST-1388,Corporate,E-Commerce
+389,CUST-1389,Consumer,E-Commerce
+390,CUST-1390,Consumer,Retail Store
+391,CUST-1391,Consumer,Retail Store
+392,CUST-1392,Consumer,Retail Store
+393,CUST-1393,Corporate,Retail Store
+394,CUST-1394,Consumer,E-Commerce
+395,CUST-1395,Consumer,E-Commerce
+396,CUST-1396,Consumer,E-Commerce
+397,CUST-1397,Corporate,E-Commerce
+398,CUST-1398,VIP,Retail Store
+399,CUST-1399,Consumer,E-Commerce
+400,CUST-1400,Consumer,Retail Store
+401,CUST-1401,VIP,Retail Store
+402,CUST-1402,Consumer,E-Commerce
+403,CUST-1403,Consumer,E-Commerce
+404,CUST-1404,VIP,E-Commerce
+405,CUST-1405,Consumer,E-Commerce
+406,CUST-1406,Corporate,E-Commerce
+407,CUST-1407,Consumer,Retail Store
+408,CUST-1408,Consumer,E-Commerce
+409,CUST-1409,Corporate,Retail Store
+410,CUST-1410,Corporate,E-Commerce
+411,CUST-1411,VIP,E-Commerce
+412,CUST-1412,VIP,Retail Store
+413,CUST-1413,Corporate,E-Commerce
+414,CUST-1414,Corporate,E-Commerce
+415,CUST-1415,Corporate,E-Commerce
+416,CUST-1416,Corporate,Retail Store
+417,CUST-1417,Consumer,Retail Store
+418,CUST-1418,Consumer,E-Commerce
+419,CUST-1419,Consumer,Retail Store
+420,CUST-1420,Consumer,E-Commerce
+421,CUST-1421,Corporate,E-Commerce
+422,CUST-1422,Consumer,E-Commerce
+423,CUST-1423,VIP,Retail Store
+424,CUST-1424,Consumer,Retail Store
+425,CUST-1425,Consumer,E-Commerce
+426,CUST-1426,Consumer,E-Commerce
+427,CUST-1427,Corporate,E-Commerce
+428,CUST-1428,Corporate,E-Commerce
+429,CUST-1429,Consumer,E-Commerce
+430,CUST-1430,Consumer,E-Commerce
+431,CUST-1431,VIP,Retail Store
+432,CUST-1432,Consumer,E-Commerce
+433,CUST-1433,Corporate,E-Commerce
+434,CUST-1434,Corporate,E-Commerce
+435,CUST-1435,Corporate,Retail Store
+436,CUST-1436,Corporate,Retail Store
+437,CUST-1437,Consumer,E-Commerce
+438,CUST-1438,Consumer,Retail Store
+439,CUST-1439,VIP,E-Commerce
+440,CUST-1440,Corporate,E-Commerce
+441,CUST-1441,Consumer,E-Commerce
+442,CUST-1442,VIP,E-Commerce
+443,CUST-1443,Consumer,E-Commerce
+444,CUST-1444,Consumer,E-Commerce
+445,CUST-1445,Consumer,Retail Store
+446,CUST-1446,VIP,Retail Store
+447,CUST-1447,Consumer,E-Commerce
+448,CUST-1448,Corporate,Retail Store
+449,CUST-1449,Unknown,Retail Store
+450,CUST-1450,Corporate,Retail Store
+451,CUST-1451,Consumer,E-Commerce
+452,CUST-1452,Consumer,Retail Store
+453,CUST-1453,Consumer,E-Commerce
+454,CUST-1454,Consumer,Retail Store
+455,CUST-1455,Consumer,E-Commerce
+456,CUST-1456,Corporate,E-Commerce
+457,CUST-1457,Corporate,Retail Store
+458,CUST-1458,VIP,E-Commerce
+459,CUST-1459,Corporate,Retail Store
+460,CUST-1460,VIP,Retail Store
+461,CUST-1461,Consumer,Retail Store
+462,CUST-1462,Consumer,E-Commerce
+463,CUST-1463,Consumer,E-Commerce
+464,CUST-1464,VIP,E-Commerce
+465,CUST-1465,Corporate,Retail Store
+466,CUST-1466,VIP,E-Commerce
+467,CUST-1467,Consumer,E-Commerce
+468,CUST-1468,VIP,E-Commerce
+469,CUST-1469,Corporate,E-Commerce
+470,CUST-1470,VIP,Retail Store
+471,CUST-1471,Corporate,Retail Store
+472,CUST-1472,Consumer,Retail Store
+473,CUST-1473,Corporate,E-Commerce
+474,CUST-1474,Consumer,E-Commerce
+475,CUST-1475,Consumer,E-Commerce
+476,CUST-1476,Consumer,Retail Store
+477,CUST-1477,Corporate,E-Commerce
+478,CUST-1478,Consumer,E-Commerce
+479,CUST-1479,Consumer,E-Commerce
+480,CUST-1480,Corporate,E-Commerce
+481,CUST-1481,Consumer,E-Commerce
+482,CUST-1482,Consumer,E-Commerce
+483,CUST-1483,VIP,Retail Store
+484,CUST-1484,Consumer,Retail Store
+485,CUST-1485,Consumer,Retail Store
+486,CUST-1486,Corporate,E-Commerce
+487,CUST-1487,Consumer,Retail Store
+488,CUST-1488,Consumer,E-Commerce
+489,CUST-1489,Consumer,E-Commerce
+490,CUST-1490,Corporate,Retail Store
+491,CUST-1491,Corporate,Retail Store
+492,CUST-1492,Consumer,E-Commerce
+493,CUST-1493,Consumer,E-Commerce
+494,CUST-1494,Consumer,Retail Store
+495,CUST-1495,Corporate,E-Commerce
+496,CUST-1496,Consumer,Retail Store
+497,CUST-1497,Corporate,Retail Store
+498,CUST-1498,Consumer,E-Commerce
+499,CUST-1499,Corporate,Retail Store
+500,CUST-1500,Consumer,Retail Store
+501,CUST-1501,Consumer,E-Commerce
+502,CUST-1502,Consumer,Retail Store
+503,CUST-1503,Consumer,E-Commerce
+504,CUST-1504,Consumer,Retail Store
+505,CUST-1505,Corporate,E-Commerce
+506,CUST-1506,VIP,E-Commerce
+507,CUST-1507,Corporate,E-Commerce
+508,CUST-1508,Consumer,E-Commerce
+509,CUST-1509,Consumer,Retail Store
+510,CUST-1510,Corporate,Retail Store
+511,CUST-1511,Consumer,Retail Store
+512,CUST-1512,VIP,Retail Store
+513,CUST-1513,Corporate,Retail Store
+514,CUST-1514,Consumer,E-Commerce
+515,CUST-1515,Corporate,E-Commerce
+516,CUST-1516,Corporate,Retail Store
+517,CUST-1517,Consumer,Retail Store
+518,CUST-1518,Consumer,E-Commerce
+519,CUST-1519,Consumer,E-Commerce
+520,CUST-1520,Consumer,E-Commerce
+521,CUST-1521,VIP,E-Commerce
+522,CUST-1522,Consumer,Retail Store
+523,CUST-1523,VIP,Retail Store
+524,CUST-1524,VIP,E-Commerce
+525,CUST-1525,Corporate,Retail Store
+526,CUST-1526,Corporate,Retail Store
+527,CUST-1527,VIP,E-Commerce
+528,CUST-1528,VIP,Retail Store
+529,CUST-1529,Consumer,E-Commerce
+530,CUST-1530,Consumer,Retail Store
+531,CUST-1531,VIP,Retail Store
+532,CUST-1532,Corporate,Retail Store
+533,CUST-1533,Consumer,E-Commerce
+534,CUST-1534,Consumer,E-Commerce
+535,CUST-1535,Consumer,E-Commerce
+536,CUST-1536,Corporate,E-Commerce
+537,CUST-1537,Consumer,Retail Store
+538,CUST-1538,Consumer,Retail Store
+539,CUST-1539,Consumer,E-Commerce
+540,CUST-1540,Consumer,Retail Store
+541,CUST-1541,Consumer,E-Commerce
+542,CUST-1542,Consumer,Retail Store
+543,CUST-1543,Consumer,E-Commerce
+544,CUST-1544,Consumer,Retail Store
+545,CUST-1545,Consumer,Retail Store
+546,CUST-1546,Corporate,Retail Store
+547,CUST-1547,Consumer,E-Commerce
+548,CUST-1548,Corporate,Retail Store
+549,CUST-1549,Corporate,Retail Store
+550,CUST-1550,Consumer,E-Commerce
+551,CUST-1551,VIP,E-Commerce
+552,CUST-1552,Corporate,Retail Store
+553,CUST-1553,Consumer,Retail Store
+554,CUST-1554,Consumer,Retail Store
+555,CUST-1555,Consumer,Retail Store
+556,CUST-1556,Unknown,E-Commerce
+557,CUST-1557,Consumer,E-Commerce
+558,CUST-1558,Corporate,E-Commerce
+559,CUST-1559,Consumer,E-Commerce
+560,CUST-1560,Consumer,E-Commerce
+561,CUST-1561,Consumer,Retail Store
+562,CUST-1562,Consumer,Retail Store
+563,CUST-1563,Consumer,E-Commerce
+564,CUST-1564,VIP,E-Commerce
+565,CUST-1565,Consumer,Retail Store
+566,CUST-1566,Corporate,Retail Store
+567,CUST-1567,Consumer,E-Commerce
+568,CUST-1568,Consumer,E-Commerce
+569,CUST-1569,Consumer,Retail Store
+570,CUST-1570,Consumer,E-Commerce
+571,CUST-1571,Corporate,E-Commerce
+572,CUST-1572,Consumer,Retail Store
+573,CUST-1573,Consumer,Retail Store
+574,CUST-1574,Consumer,Retail Store
+575,CUST-1575,Consumer,Retail Store
+576,CUST-1576,Consumer,E-Commerce
+577,CUST-1577,Consumer,E-Commerce
+578,CUST-1578,Corporate,Retail Store
+579,CUST-1579,VIP,Retail Store
+580,CUST-1580,VIP,E-Commerce
+581,CUST-1581,Corporate,Retail Store
+582,CUST-1582,Consumer,E-Commerce
+583,CUST-1583,Corporate,E-Commerce
+584,CUST-1584,VIP,Retail Store
+585,CUST-1585,Consumer,Retail Store
+586,CUST-1586,Corporate,E-Commerce
+587,CUST-1587,Consumer,E-Commerce
+588,CUST-1588,Consumer,Retail Store
+589,CUST-1589,Consumer,E-Commerce
+590,CUST-1590,VIP,E-Commerce
+591,CUST-1591,Corporate,E-Commerce
+592,CUST-1592,Consumer,Retail Store
+593,CUST-1593,Consumer,E-Commerce
+594,CUST-1594,Consumer,Retail Store
+595,CUST-1595,Consumer,Retail Store
+596,CUST-1596,Consumer,Retail Store
+597,CUST-1597,Consumer,E-Commerce
+598,CUST-1598,VIP,E-Commerce
+599,CUST-1599,Consumer,E-Commerce
+600,CUST-1600,Corporate,E-Commerce
+601,CUST-1601,Corporate,E-Commerce
+602,CUST-1602,Consumer,E-Commerce
+603,CUST-1603,Consumer,Retail Store
+604,CUST-1604,Consumer,E-Commerce
+605,CUST-1605,Consumer,Retail Store
+606,CUST-1606,Consumer,E-Commerce
+607,CUST-1607,Consumer,Retail Store
+608,CUST-1608,Consumer,Retail Store
+609,CUST-1609,Consumer,E-Commerce
+610,CUST-1610,Consumer,E-Commerce
+611,CUST-1611,Consumer,E-Commerce
+612,CUST-1612,Consumer,E-Commerce
+613,CUST-1613,Corporate,Retail Store
+614,CUST-1614,Corporate,E-Commerce
+615,CUST-1615,Consumer,E-Commerce
+616,CUST-1616,VIP,Retail Store
+617,CUST-1617,Consumer,E-Commerce
+618,CUST-1618,Corporate,Retail Store
+619,CUST-1619,Consumer,E-Commerce
+620,CUST-1620,VIP,Retail Store
+621,CUST-1621,Consumer,E-Commerce
+622,CUST-1622,VIP,Retail Store
+623,CUST-1623,Consumer,E-Commerce
+624,CUST-1624,Consumer,E-Commerce
+625,CUST-1625,Corporate,E-Commerce
+626,CUST-1626,Consumer,Retail Store
+627,CUST-1627,Consumer,Retail Store
+628,CUST-1628,Consumer,E-Commerce
+629,CUST-1629,Consumer,Retail Store
+630,CUST-1630,VIP,E-Commerce
+631,CUST-1631,Corporate,E-Commerce
+632,CUST-1632,Corporate,Retail Store
+633,CUST-1633,Consumer,E-Commerce
+634,CUST-1634,Corporate,Retail Store
+635,CUST-1635,VIP,Retail Store
+636,CUST-1636,Corporate,E-Commerce
+637,CUST-1637,Consumer,E-Commerce
+638,CUST-1638,Corporate,E-Commerce
+639,CUST-1639,VIP,Retail Store
+640,CUST-1640,VIP,Retail Store
+641,CUST-1641,Unknown,Retail Store
+642,CUST-1642,Corporate,Retail Store
+643,CUST-1643,Consumer,Retail Store
+644,CUST-1644,Corporate,E-Commerce
+645,CUST-1645,Consumer,E-Commerce
+646,CUST-1646,Corporate,Retail Store
+647,CUST-1647,Consumer,E-Commerce
+648,CUST-1648,Corporate,Retail Store
+649,CUST-1649,Consumer,Retail Store
+650,CUST-1650,VIP,Retail Store
+651,CUST-1651,Corporate,E-Commerce
+652,CUST-1652,Consumer,Retail Store
+653,CUST-1653,Consumer,E-Commerce
+654,CUST-1654,Consumer,Retail Store
+655,CUST-1655,Consumer,E-Commerce
+656,CUST-1656,VIP,Retail Store
+657,CUST-1657,Corporate,Retail Store
+658,CUST-1658,Corporate,E-Commerce
+659,CUST-1659,Corporate,E-Commerce
+660,CUST-1660,VIP,Retail Store
+661,CUST-1661,Consumer,E-Commerce
+662,CUST-1662,Corporate,Retail Store
+663,CUST-1663,Corporate,E-Commerce
+664,CUST-1664,Consumer,Retail Store
+665,CUST-1665,Consumer,Retail Store
+666,CUST-1666,Consumer,E-Commerce
+667,CUST-1667,Consumer,E-Commerce
+668,CUST-1668,Consumer,Retail Store
+669,CUST-1669,Corporate,E-Commerce
+670,CUST-1670,Corporate,Retail Store
+671,CUST-1671,Corporate,Retail Store
+672,CUST-1672,Corporate,Retail Store
+673,CUST-1673,Consumer,Retail Store
+674,CUST-1674,Consumer,E-Commerce
+675,CUST-1675,Unknown,E-Commerce
+676,CUST-1676,Corporate,E-Commerce
+677,CUST-1677,Consumer,Retail Store
+678,CUST-1678,Consumer,E-Commerce
+679,CUST-1679,Corporate,Retail Store
+680,CUST-1680,Consumer,E-Commerce
+681,CUST-1681,Consumer,Retail Store
+682,CUST-1682,Consumer,E-Commerce
+683,CUST-1683,Consumer,Retail Store
+684,CUST-1684,VIP,Retail Store
+685,CUST-1685,Consumer,Retail Store
+686,CUST-1686,Consumer,Retail Store
+687,CUST-1687,Consumer,E-Commerce
+688,CUST-1688,Corporate,E-Commerce
+689,CUST-1689,Consumer,Retail Store
+690,CUST-1690,Corporate,Retail Store
+691,CUST-1691,Consumer,E-Commerce
+692,CUST-1692,Consumer,Retail Store
+693,CUST-1693,Consumer,Retail Store
+694,CUST-1694,Consumer,E-Commerce
+695,CUST-1695,Consumer,Retail Store
+696,CUST-1696,Consumer,E-Commerce
+697,CUST-1697,Corporate,E-Commerce
+698,CUST-1698,Consumer,E-Commerce
+699,CUST-1699,Consumer,E-Commerce
+700,CUST-1700,Consumer,E-Commerce
+701,CUST-1701,Corporate,Retail Store
+702,CUST-1702,Corporate,Retail Store
+703,CUST-1703,VIP,Retail Store
+704,CUST-1704,VIP,E-Commerce
+705,CUST-1705,Corporate,E-Commerce
+706,CUST-1706,Consumer,E-Commerce
+707,CUST-1707,Consumer,Retail Store
+708,CUST-1708,Corporate,Retail Store
+709,CUST-1709,Corporate,Retail Store
+710,CUST-1710,Corporate,E-Commerce
+711,CUST-1711,Consumer,E-Commerce
+712,CUST-1712,Corporate,E-Commerce
+713,CUST-1713,Consumer,E-Commerce
+714,CUST-1714,Consumer,Retail Store
+715,CUST-1715,Consumer,E-Commerce
+716,CUST-1716,Corporate,Retail Store
+717,CUST-1717,Consumer,E-Commerce
+718,CUST-1718,Corporate,E-Commerce
+719,CUST-1719,VIP,Retail Store
+720,CUST-1720,Corporate,Retail Store
+721,CUST-1721,Consumer,Retail Store
+722,CUST-1722,VIP,Retail Store
+723,CUST-1723,Consumer,Retail Store
+724,CUST-1724,VIP,Retail Store
+725,CUST-1725,Consumer,Retail Store
+726,CUST-1726,Consumer,Retail Store
+727,CUST-1727,Corporate,E-Commerce
+728,CUST-1728,Consumer,Retail Store
+729,CUST-1729,Corporate,E-Commerce
+730,CUST-1730,Corporate,Retail Store
+731,CUST-1731,Corporate,E-Commerce
+732,CUST-1732,Consumer,Retail Store
+733,CUST-1733,VIP,E-Commerce
+734,CUST-1734,Consumer,E-Commerce
+735,CUST-1735,Consumer,E-Commerce
+736,CUST-1736,Consumer,E-Commerce
+737,CUST-1737,Consumer,E-Commerce
+738,CUST-1738,Corporate,Retail Store
+739,CUST-1739,Consumer,Retail Store
+740,CUST-1740,VIP,Retail Store
+741,CUST-1741,Consumer,Retail Store
+742,CUST-1742,VIP,E-Commerce
+743,CUST-1743,Consumer,E-Commerce
+744,CUST-1744,Corporate,Retail Store
+745,CUST-1745,Consumer,Retail Store
+746,CUST-1746,Corporate,E-Commerce
+747,CUST-1747,Consumer,E-Commerce
+748,CUST-1748,Consumer,Retail Store
+749,CUST-1749,Consumer,Retail Store
+750,CUST-1750,Consumer,E-Commerce
+751,CUST-1751,Corporate,Retail Store
+752,CUST-1752,Corporate,E-Commerce
+753,CUST-1753,Consumer,Retail Store
+754,CUST-1754,Consumer,E-Commerce
+755,CUST-1755,Corporate,E-Commerce
+756,CUST-1756,Corporate,Retail Store
+757,CUST-1757,VIP,E-Commerce
+758,CUST-1758,Consumer,E-Commerce
+759,CUST-1759,VIP,Retail Store
+760,CUST-1760,Corporate,E-Commerce
+761,CUST-1761,Consumer,Retail Store
+762,CUST-1762,VIP,E-Commerce
+763,CUST-1763,Consumer,E-Commerce
+764,CUST-1764,Consumer,E-Commerce
+765,CUST-1765,Consumer,Retail Store
+766,CUST-1766,Consumer,E-Commerce
+767,CUST-1767,Consumer,Retail Store
+768,CUST-1768,Corporate,E-Commerce
+769,CUST-1769,Corporate,Retail Store
+770,CUST-1770,Consumer,E-Commerce
+771,CUST-1771,VIP,E-Commerce
+772,CUST-1772,Consumer,Retail Store
+773,CUST-1773,Consumer,E-Commerce
+774,CUST-1774,Corporate,Retail Store
+775,CUST-1775,Consumer,Retail Store
+776,CUST-1776,VIP,Retail Store
+777,CUST-1777,Corporate,E-Commerce
+778,CUST-1778,Consumer,Retail Store
+779,CUST-1779,Consumer,E-Commerce
+780,CUST-1780,Consumer,E-Commerce
+781,CUST-1781,Consumer,E-Commerce
+782,CUST-1782,Consumer,E-Commerce
+783,CUST-1783,Corporate,Retail Store
+784,CUST-1784,Consumer,Retail Store
+785,CUST-1785,VIP,E-Commerce
+786,CUST-1786,Consumer,Retail Store
+787,CUST-1787,VIP,E-Commerce
+788,CUST-1788,Consumer,E-Commerce
+789,CUST-1789,Corporate,Retail Store
+790,CUST-1790,Consumer,Retail Store
+791,CUST-1791,Consumer,E-Commerce
+792,CUST-1792,Consumer,E-Commerce
+793,CUST-1793,Corporate,E-Commerce
+794,CUST-1794,Consumer,Retail Store
+795,CUST-1795,Corporate,E-Commerce
+796,CUST-1796,VIP,E-Commerce
+797,CUST-1797,Corporate,E-Commerce
+798,CUST-1798,Corporate,Retail Store
+799,CUST-1799,Consumer,Retail Store
+800,CUST-1800,Corporate,E-Commerce
+801,CUST-1801,VIP,E-Commerce
+802,CUST-1802,Consumer,E-Commerce
+803,CUST-1803,Consumer,Retail Store
+804,CUST-1804,Consumer,E-Commerce
+805,CUST-1805,Consumer,Retail Store
+806,CUST-1806,Corporate,Retail Store
+807,CUST-1807,Consumer,E-Commerce
+808,CUST-1808,Consumer,Retail Store
+809,CUST-1809,VIP,E-Commerce
+810,CUST-1810,VIP,E-Commerce
+811,CUST-1811,Consumer,E-Commerce
+812,CUST-1812,VIP,E-Commerce
+813,CUST-1813,VIP,E-Commerce
+814,CUST-1814,Consumer,E-Commerce
+815,CUST-1815,Consumer,E-Commerce
+816,CUST-1816,Consumer,Retail Store
+817,CUST-1817,Corporate,E-Commerce
+818,CUST-1818,Consumer,Retail Store
+819,CUST-1819,Consumer,Retail Store
+820,CUST-1820,Corporate,E-Commerce
+821,CUST-1821,Consumer,Retail Store
+822,CUST-1822,Corporate,E-Commerce
+823,CUST-1823,Consumer,Retail Store
+824,CUST-1824,Corporate,E-Commerce
+825,CUST-1825,Corporate,Retail Store
+826,CUST-1826,Consumer,E-Commerce
+827,CUST-1827,Consumer,E-Commerce
+828,CUST-1828,Consumer,E-Commerce
+829,CUST-1829,Consumer,Retail Store
+830,CUST-1830,Corporate,E-Commerce
+831,CUST-1831,Consumer,E-Commerce
+832,CUST-1832,VIP,E-Commerce
+833,CUST-1833,VIP,E-Commerce
+834,CUST-1834,Consumer,E-Commerce
+835,CUST-1835,Consumer,E-Commerce
+836,CUST-1837,Consumer,E-Commerce
+837,CUST-1838,Consumer,Retail Store
+838,CUST-1839,Corporate,E-Commerce
+839,CUST-1840,Consumer,E-Commerce
+840,CUST-1841,Corporate,Retail Store
+841,CUST-1842,Corporate,Retail Store
+842,CUST-1843,VIP,E-Commerce
+843,CUST-1844,Consumer,Retail Store
+844,CUST-1845,VIP,Retail Store
+845,CUST-1846,Consumer,Retail Store
+846,CUST-1847,Consumer,E-Commerce
+847,CUST-1848,Consumer,E-Commerce
+848,CUST-1849,Corporate,E-Commerce
+849,CUST-1850,Corporate,Retail Store
+850,CUST-1851,Corporate,E-Commerce
+851,CUST-1852,Corporate,E-Commerce
+852,CUST-1853,Consumer,Retail Store
+853,CUST-1854,Corporate,E-Commerce
+854,CUST-1855,Consumer,E-Commerce
+855,CUST-1856,Corporate,Retail Store
+856,CUST-1857,Consumer,Retail Store
+857,CUST-1858,VIP,E-Commerce
+858,CUST-1859,Consumer,Retail Store
+859,CUST-1860,Consumer,Retail Store
+860,CUST-1861,Consumer,Retail Store
+861,CUST-1862,Consumer,Retail Store
+862,CUST-1863,Consumer,Retail Store
+863,CUST-1864,Corporate,E-Commerce
+864,CUST-1865,Consumer,E-Commerce
+865,CUST-1866,Corporate,E-Commerce
+866,CUST-1867,Consumer,Retail Store
+867,CUST-1868,Consumer,E-Commerce
+868,CUST-1869,Consumer,E-Commerce
+869,CUST-1870,Consumer,E-Commerce
+870,CUST-1871,Consumer,Retail Store
+871,CUST-1872,Consumer,Retail Store
+872,CUST-1873,Corporate,E-Commerce
+873,CUST-1874,Consumer,E-Commerce
+874,CUST-1875,Corporate,E-Commerce
+875,CUST-1876,Consumer,Retail Store
+876,CUST-1877,Consumer,Retail Store
+877,CUST-1878,Consumer,Retail Store
+878,CUST-1879,Corporate,E-Commerce
+879,CUST-1880,Consumer,E-Commerce
+880,CUST-1881,Consumer,E-Commerce
+881,CUST-1882,VIP,Retail Store
+882,CUST-1883,VIP,E-Commerce
+883,CUST-1884,Consumer,E-Commerce
+884,CUST-1885,Consumer,E-Commerce
+885,CUST-1886,Consumer,E-Commerce
+886,CUST-1887,Consumer,Retail Store
+887,CUST-1888,Consumer,Retail Store
+888,CUST-1889,Consumer,Retail Store
+889,CUST-1890,Consumer,E-Commerce
+890,CUST-1891,Consumer,Retail Store
+891,CUST-1892,Corporate,Retail Store
+892,CUST-1893,VIP,Retail Store
+893,CUST-1894,Consumer,E-Commerce
+894,CUST-1895,VIP,Retail Store
+895,CUST-1896,Consumer,Retail Store
+896,CUST-1897,Consumer,E-Commerce
+897,CUST-1898,Corporate,E-Commerce
+898,CUST-1899,VIP,E-Commerce
+899,CUST-1900,Consumer,E-Commerce
+900,CUST-1901,Corporate,Retail Store
+901,CUST-1902,Consumer,E-Commerce
+902,CUST-1903,Consumer,E-Commerce
+903,CUST-1904,Consumer,Retail Store
+904,CUST-1905,VIP,Retail Store
+905,CUST-1906,Corporate,E-Commerce
+906,CUST-1907,VIP,E-Commerce
+907,CUST-1908,Corporate,E-Commerce
+908,CUST-1909,Consumer,Retail Store
+909,CUST-1910,Consumer,E-Commerce
+910,CUST-1911,Consumer,E-Commerce
+911,CUST-1912,Consumer,Retail Store
+912,CUST-1913,Consumer,Retail Store
+913,CUST-1914,Consumer,E-Commerce
+914,CUST-1915,Consumer,E-Commerce
+915,CUST-1916,Corporate,Retail Store
+916,CUST-1917,Consumer,E-Commerce
+917,CUST-1918,Consumer,E-Commerce
+918,CUST-1919,Corporate,E-Commerce
+919,CUST-1920,Corporate,E-Commerce
+920,CUST-1921,Consumer,E-Commerce
+921,CUST-1922,Corporate,Retail Store
+922,CUST-1923,Consumer,E-Commerce
+923,CUST-1924,Corporate,Retail Store
+924,CUST-1925,Consumer,E-Commerce
+925,CUST-1926,Consumer,E-Commerce
+926,CUST-1927,Consumer,E-Commerce
+927,CUST-1928,Consumer,E-Commerce
+928,CUST-1929,Corporate,E-Commerce
+929,CUST-1930,Consumer,Retail Store
+930,CUST-1931,VIP,Retail Store
+931,CUST-1932,Consumer,Retail Store
+932,CUST-1933,Consumer,E-Commerce
+933,CUST-1934,Consumer,Retail Store
+934,CUST-1935,Corporate,E-Commerce
+935,CUST-1936,Consumer,Retail Store
+936,CUST-1937,VIP,Retail Store
+937,CUST-1938,Consumer,Retail Store
+938,CUST-1939,Consumer,E-Commerce
+939,CUST-1940,Consumer,Retail Store
+940,CUST-1941,Corporate,Retail Store
+941,CUST-1942,Consumer,E-Commerce
+942,CUST-1943,Consumer,E-Commerce
+943,CUST-1944,VIP,Retail Store
+944,CUST-1945,Consumer,E-Commerce
+945,CUST-1946,Corporate,E-Commerce
+946,CUST-1947,Consumer,Retail Store
+947,CUST-1948,Consumer,E-Commerce
+948,CUST-1949,Consumer,E-Commerce
+949,CUST-1950,Consumer,E-Commerce
+950,CUST-1951,Consumer,Retail Store
+951,CUST-1952,Consumer,E-Commerce
+952,CUST-1953,Consumer,Retail Store
+953,CUST-1954,Consumer,E-Commerce
+954,CUST-1955,Consumer,E-Commerce
+955,CUST-1956,Consumer,Retail Store
+956,CUST-1957,Corporate,E-Commerce
+957,CUST-1958,Consumer,E-Commerce
+958,CUST-1959,Consumer,E-Commerce
+959,CUST-1960,Consumer,E-Commerce
+960,CUST-1961,Consumer,E-Commerce
+961,CUST-1962,Consumer,E-Commerce
+962,CUST-1963,Corporate,E-Commerce
+963,CUST-1964,Consumer,E-Commerce
+964,CUST-1965,Consumer,Retail Store
+965,CUST-1966,Corporate,Retail Store
+966,CUST-1967,Consumer,E-Commerce
+967,CUST-1968,Consumer,E-Commerce
+968,CUST-1969,VIP,E-Commerce
+969,CUST-1970,VIP,E-Commerce
+970,CUST-1971,VIP,E-Commerce
+971,CUST-1972,Consumer,E-Commerce
+972,CUST-1973,Consumer,Retail Store
+973,CUST-1974,Corporate,Retail Store
+974,CUST-1975,Consumer,E-Commerce
+975,CUST-1976,Consumer,E-Commerce
+976,CUST-1977,Consumer,E-Commerce
+977,CUST-1978,Corporate,E-Commerce
+978,CUST-1979,Consumer,E-Commerce
+979,CUST-1980,Consumer,Retail Store
+980,CUST-1981,Corporate,Retail Store
+981,CUST-1982,Consumer,Retail Store
+982,CUST-1983,Consumer,E-Commerce
+983,CUST-1984,Consumer,Retail Store
+984,CUST-1985,Corporate,E-Commerce
+985,CUST-1986,Consumer,E-Commerce
+986,CUST-1987,Corporate,Retail Store
+987,CUST-1988,Corporate,E-Commerce
+988,CUST-1989,Corporate,E-Commerce
+989,CUST-1990,VIP,E-Commerce
+990,CUST-1991,Consumer,E-Commerce
+991,CUST-1992,Consumer,E-Commerce
+992,CUST-1993,Consumer,E-Commerce
+993,CUST-1994,Consumer,E-Commerce
+994,CUST-1995,VIP,Retail Store
+995,CUST-1996,Corporate,E-Commerce
+996,CUST-1997,Consumer,E-Commerce
+997,CUST-1998,Consumer,Retail Store
+998,CUST-1999,Corporate,Retail Store
+999,CUST-2000,VIP,Retail Store
+1000,CUST-2001,Consumer,E-Commerce
+1001,CUST-2002,Consumer,Retail Store
+1002,CUST-2003,Consumer,E-Commerce
+1003,CUST-2004,Consumer,Retail Store
+1004,CUST-2005,Consumer,E-Commerce
+1005,CUST-2006,VIP,Retail Store
+1006,CUST-2007,Consumer,E-Commerce
+1007,CUST-2008,Consumer,E-Commerce
+1008,CUST-2009,Corporate,E-Commerce
+1009,CUST-2010,Consumer,E-Commerce
+1010,CUST-2011,Corporate,E-Commerce
+1011,CUST-2012,Consumer,E-Commerce
+1012,CUST-2013,Consumer,E-Commerce
+1013,CUST-2014,Consumer,Retail Store
+1014,CUST-2015,Consumer,E-Commerce
+1015,CUST-2016,Corporate,E-Commerce
+1016,CUST-2017,Consumer,Retail Store
+1017,CUST-2018,Corporate,Retail Store
+1018,CUST-2019,Consumer,E-Commerce
+1019,CUST-2020,Corporate,Retail Store
+1020,CUST-2021,Corporate,E-Commerce
+1021,CUST-2022,Corporate,Retail Store
+1022,CUST-2023,Consumer,E-Commerce
+1023,CUST-2024,Consumer,E-Commerce
+1024,CUST-2025,VIP,Retail Store
+1025,CUST-2026,Corporate,Retail Store
+1026,CUST-2027,Consumer,E-Commerce
+1027,CUST-2028,Consumer,E-Commerce
+1028,CUST-2029,VIP,E-Commerce
+1029,CUST-2030,Consumer,E-Commerce
+1030,CUST-2031,Corporate,E-Commerce
+1031,CUST-2032,Corporate,E-Commerce
+1032,CUST-2033,Consumer,Retail Store
+1033,CUST-2034,Consumer,E-Commerce
+1034,CUST-2035,Corporate,E-Commerce
+1035,CUST-2036,Corporate,E-Commerce
+1036,CUST-2037,VIP,E-Commerce
+1037,CUST-2038,Corporate,Retail Store
+1038,CUST-2039,Consumer,Retail Store
+1039,CUST-2040,Corporate,E-Commerce
+1040,CUST-2041,Consumer,E-Commerce
+1041,CUST-2042,Corporate,E-Commerce
+1042,CUST-2043,Consumer,Retail Store
+1043,CUST-2044,Consumer,Retail Store
+1044,CUST-2045,Consumer,E-Commerce
+1045,CUST-2046,Consumer,E-Commerce
+1046,CUST-2047,Consumer,E-Commerce
+1047,CUST-2048,VIP,E-Commerce
+1048,CUST-2049,VIP,E-Commerce
+1049,CUST-2050,Consumer,E-Commerce
+1050,CUST-2051,Consumer,E-Commerce
+1051,CUST-2052,Corporate,E-Commerce
+1052,CUST-2053,Corporate,E-Commerce
+1053,CUST-2054,Consumer,Retail Store
+1054,CUST-2055,Consumer,Retail Store
+1055,CUST-2056,Consumer,Retail Store
+1056,CUST-2057,Consumer,E-Commerce
+1057,CUST-2058,Corporate,Retail Store
+1058,CUST-2059,Consumer,E-Commerce
+1059,CUST-2060,Corporate,Retail Store
+1060,CUST-2061,Consumer,E-Commerce
+1061,CUST-2062,Corporate,E-Commerce
+1062,CUST-2063,Corporate,E-Commerce
+1063,CUST-2064,Corporate,E-Commerce
+1064,CUST-2065,VIP,E-Commerce
+1065,CUST-2066,Consumer,E-Commerce
+1066,CUST-2067,Consumer,E-Commerce
+1067,CUST-2068,Corporate,E-Commerce
+1068,CUST-2069,Consumer,Retail Store
+1069,CUST-2070,Consumer,Retail Store
+1070,CUST-2071,Corporate,E-Commerce
+1071,CUST-2072,Consumer,E-Commerce
+1072,CUST-2073,Corporate,E-Commerce
+1073,CUST-2074,Consumer,E-Commerce
+1074,CUST-2075,Consumer,Retail Store
+1075,CUST-2076,Corporate,Retail Store
+1076,CUST-2077,VIP,E-Commerce
+1077,CUST-2078,VIP,E-Commerce
+1078,CUST-2079,Consumer,E-Commerce
+1079,CUST-2080,Corporate,E-Commerce
+1080,CUST-2081,Corporate,E-Commerce
+1081,CUST-2082,Corporate,Retail Store
+1082,CUST-2083,Consumer,E-Commerce
+1083,CUST-2084,VIP,Retail Store
+1084,CUST-2085,Corporate,Retail Store
+1085,CUST-2086,Corporate,Retail Store
+1086,CUST-2087,Consumer,E-Commerce
+1087,CUST-2088,VIP,E-Commerce
+1088,CUST-2089,Consumer,Retail Store
+1089,CUST-2090,Corporate,E-Commerce
+1090,CUST-2091,Corporate,Retail Store
+1091,CUST-2092,Consumer,Retail Store
+1092,CUST-2093,Corporate,E-Commerce
+1093,CUST-2094,Consumer,E-Commerce
+1094,CUST-2095,VIP,Retail Store
+1095,CUST-2096,Corporate,E-Commerce
+1096,CUST-2097,Consumer,Retail Store
+1097,CUST-2098,Consumer,E-Commerce
+1098,CUST-2099,Consumer,E-Commerce
+1099,CUST-2100,Consumer,E-Commerce
+1100,CUST-2101,Consumer,Retail Store
+1101,CUST-2102,Corporate,Retail Store
+1102,CUST-2103,Consumer,Retail Store
+1103,CUST-2104,Consumer,Retail Store
+1104,CUST-2105,Corporate,Retail Store
+1105,CUST-2106,Consumer,Retail Store
+1106,CUST-2107,Corporate,E-Commerce
+1107,CUST-2108,Consumer,Retail Store
+1108,CUST-2109,Consumer,Retail Store
+1109,CUST-2110,Consumer,Retail Store
+1110,CUST-2111,Consumer,Retail Store
+1111,CUST-2112,Consumer,E-Commerce
+1112,CUST-2113,Corporate,E-Commerce
+1113,CUST-2114,Consumer,Retail Store
+1114,CUST-2115,VIP,E-Commerce
+1115,CUST-2116,Consumer,E-Commerce
+1116,CUST-2117,Consumer,Retail Store
+1117,CUST-2118,Corporate,Retail Store
+1118,CUST-2119,Consumer,Retail Store
+1119,CUST-2120,Corporate,Retail Store
+1120,CUST-2121,Consumer,Retail Store
+1121,CUST-2122,Consumer,Retail Store
+1122,CUST-2123,Consumer,Retail Store
+1123,CUST-2124,Corporate,E-Commerce
+1124,CUST-2125,VIP,Retail Store
+1125,CUST-2126,Consumer,Retail Store
+1126,CUST-2127,Consumer,Retail Store
+1127,CUST-2128,Consumer,Retail Store
+1128,CUST-2129,Consumer,Retail Store
+1129,CUST-2130,Consumer,E-Commerce
+1130,CUST-2131,Consumer,E-Commerce
+1131,CUST-2132,Consumer,Retail Store
+1132,CUST-2133,Consumer,Retail Store
+1133,CUST-2134,Consumer,E-Commerce
+1134,CUST-2135,Consumer,Retail Store
+1135,CUST-2136,VIP,E-Commerce
+1136,CUST-2137,Consumer,E-Commerce
+1137,CUST-2138,Corporate,Retail Store
+1138,CUST-2139,Consumer,Retail Store
+1139,CUST-2140,Corporate,Retail Store
+1140,CUST-2141,VIP,E-Commerce
+1141,CUST-2142,Corporate,Retail Store
+1142,CUST-2143,VIP,Retail Store
+1143,CUST-2144,Consumer,Retail Store
+1144,CUST-2145,Consumer,Retail Store
+1145,CUST-2146,Consumer,E-Commerce
+1146,CUST-2147,Corporate,Retail Store
+1147,CUST-2148,Consumer,E-Commerce
+1148,CUST-2149,Consumer,E-Commerce
+1149,CUST-2150,Corporate,Retail Store
+1150,CUST-2151,Corporate,Retail Store
+1151,CUST-2152,Corporate,E-Commerce
+1152,CUST-2153,Consumer,E-Commerce
+1153,CUST-2154,Consumer,E-Commerce
+1154,CUST-2155,Consumer,Retail Store
+1155,CUST-2156,Consumer,Retail Store
+1156,CUST-2157,Consumer,E-Commerce
+1157,CUST-2158,VIP,E-Commerce
+1158,CUST-2159,Consumer,E-Commerce
+1159,CUST-2160,Corporate,Retail Store
+1160,CUST-2161,VIP,E-Commerce
+1161,CUST-2162,Corporate,E-Commerce
+1162,CUST-2163,VIP,Retail Store
+1163,CUST-2164,Consumer,E-Commerce
+1164,CUST-2165,Consumer,Retail Store
+1165,CUST-2166,Corporate,Retail Store
+1166,CUST-2167,Consumer,Retail Store
+1167,CUST-2168,VIP,E-Commerce
+1168,CUST-2169,Corporate,E-Commerce
+1169,CUST-2170,VIP,Retail Store
+1170,CUST-2171,Consumer,Retail Store
+1171,CUST-2172,Corporate,Retail Store
+1172,CUST-2173,Corporate,Retail Store
+1173,CUST-2174,Consumer,Retail Store
+1174,CUST-2175,Consumer,E-Commerce
+1175,CUST-2176,Corporate,E-Commerce
+1176,CUST-2177,VIP,Retail Store
+1177,CUST-2178,Consumer,Retail Store
+1178,CUST-2179,VIP,E-Commerce
+1179,CUST-2180,Consumer,E-Commerce
+1180,CUST-2181,Consumer,E-Commerce
+1181,CUST-2182,Corporate,E-Commerce
+1182,CUST-2183,VIP,Retail Store
+1183,CUST-2184,Corporate,Retail Store
+1184,CUST-2185,VIP,Retail Store
+1185,CUST-2186,Consumer,E-Commerce
+1186,CUST-2187,VIP,Retail Store
+1187,CUST-2188,VIP,Retail Store
+1188,CUST-2189,Corporate,Retail Store
+1189,CUST-2190,Consumer,Retail Store
+1190,CUST-2191,Consumer,Retail Store
+1191,CUST-2192,Consumer,E-Commerce
+1192,CUST-2193,VIP,E-Commerce
+1193,CUST-2194,Corporate,E-Commerce
+1194,CUST-2195,Corporate,E-Commerce
+1195,CUST-2196,Corporate,E-Commerce
+1196,CUST-2197,Consumer,E-Commerce
+1197,CUST-2198,Consumer,E-Commerce
+1198,CUST-2199,Consumer,Retail Store
+1199,CUST-2200,Corporate,Retail Store
+1200,CUST-2201,VIP,Retail Store
+1201,CUST-2202,Consumer,E-Commerce
+1202,CUST-2203,Corporate,E-Commerce
+1203,CUST-2204,VIP,Retail Store
+1204,CUST-2205,VIP,Retail Store
+1205,CUST-2206,Consumer,Retail Store
+1206,CUST-2207,VIP,E-Commerce
+1207,CUST-2208,Consumer,E-Commerce
+1208,CUST-2209,Corporate,E-Commerce
+1209,CUST-2210,Consumer,Retail Store
+1210,CUST-2211,Consumer,E-Commerce
+1211,CUST-2212,VIP,Retail Store
+1212,CUST-2213,Consumer,Retail Store
+1213,CUST-2214,Corporate,Retail Store
+1214,CUST-2215,Consumer,Retail Store
+1215,CUST-2216,Corporate,Retail Store
+1216,CUST-2217,Corporate,E-Commerce
+1217,CUST-2218,Corporate,E-Commerce
+1218,CUST-2219,Corporate,Retail Store
+1219,CUST-2220,Consumer,Retail Store
+1220,CUST-2221,Consumer,E-Commerce
+1221,CUST-2222,Consumer,Retail Store
+1222,CUST-2223,Consumer,E-Commerce
+1223,CUST-2224,Consumer,Retail Store
+1224,CUST-2225,Corporate,E-Commerce
+1225,CUST-2226,Corporate,E-Commerce
+1226,CUST-2227,Consumer,Retail Store
+1227,CUST-2228,Consumer,E-Commerce
+1228,CUST-2229,Consumer,E-Commerce
+1229,CUST-2230,Consumer,E-Commerce
+1230,CUST-2231,Consumer,E-Commerce
+1231,CUST-2232,Consumer,Retail Store
+1232,CUST-2233,VIP,Retail Store
+1233,CUST-2234,Corporate,Retail Store
+1234,CUST-2235,Corporate,E-Commerce
+1235,CUST-2236,Consumer,E-Commerce
+1236,CUST-2237,Consumer,Retail Store
+1237,CUST-2238,Corporate,E-Commerce
+1238,CUST-2239,VIP,E-Commerce
+1239,CUST-2240,Consumer,Retail Store
+1240,CUST-2241,Consumer,E-Commerce
+1241,CUST-2242,Consumer,E-Commerce
+1242,CUST-2243,Consumer,E-Commerce
+1243,CUST-2244,Consumer,E-Commerce
+1244,CUST-2245,Corporate,E-Commerce
+1245,CUST-2246,Consumer,E-Commerce
+1246,CUST-2247,Consumer,Retail Store
+1247,CUST-2248,Consumer,Retail Store
+1248,CUST-2249,Corporate,E-Commerce
+1249,CUST-2250,Consumer,E-Commerce
+1250,CUST-2251,Consumer,Retail Store
+1251,CUST-2252,Consumer,E-Commerce
+1252,CUST-2253,Consumer,E-Commerce
+1253,CUST-2254,Consumer,E-Commerce
+1254,CUST-2255,Consumer,Retail Store
+1255,CUST-2256,Consumer,E-Commerce
+1256,CUST-2257,Corporate,Retail Store
+1257,CUST-2258,Consumer,E-Commerce
+1258,CUST-2259,Consumer,Retail Store
+1259,CUST-2260,Consumer,Retail Store
+1260,CUST-2261,Consumer,Retail Store
+1261,CUST-2262,Consumer,Retail Store
+1262,CUST-2263,Corporate,E-Commerce
+1263,CUST-2264,Consumer,Retail Store
+1264,CUST-2265,Consumer,E-Commerce
+1265,CUST-2266,Consumer,Retail Store
+1266,CUST-2267,VIP,Retail Store
+1267,CUST-2268,Unknown,E-Commerce
+1268,CUST-2269,Corporate,E-Commerce
+1269,CUST-2270,Consumer,Retail Store
+1270,CUST-2271,Corporate,Retail Store
+1271,CUST-2272,Consumer,Retail Store
+1272,CUST-2273,Corporate,E-Commerce
+1273,CUST-2274,Consumer,E-Commerce
+1274,CUST-2275,VIP,Retail Store
+1275,CUST-2276,VIP,Retail Store
+1276,CUST-2277,VIP,E-Commerce
+1277,CUST-2278,Consumer,E-Commerce
+1278,CUST-2279,Consumer,E-Commerce
+1279,CUST-2280,Consumer,Retail Store
+1280,CUST-2281,Corporate,E-Commerce
+1281,CUST-2282,Consumer,E-Commerce
+1282,CUST-2283,VIP,E-Commerce
+1283,CUST-2284,Consumer,E-Commerce
+1284,CUST-2285,Consumer,E-Commerce
+1285,CUST-2286,Consumer,E-Commerce
+1286,CUST-2287,Consumer,E-Commerce
+1287,CUST-2288,VIP,E-Commerce
+1288,CUST-2289,Corporate,Retail Store
+1289,CUST-2290,Consumer,Retail Store
+1290,CUST-2291,VIP,Retail Store
+1291,CUST-2292,Consumer,E-Commerce
+1292,CUST-2293,Corporate,E-Commerce
+1293,CUST-2294,Consumer,Retail Store
+1294,CUST-2295,VIP,Retail Store
+1295,CUST-2296,Consumer,E-Commerce
+1296,CUST-2297,Corporate,Retail Store
+1297,CUST-2298,Consumer,E-Commerce
+1298,CUST-2299,Consumer,E-Commerce
+1299,CUST-2300,Corporate,E-Commerce
+1300,CUST-2301,Corporate,E-Commerce
+1301,CUST-2302,Consumer,E-Commerce
+1302,CUST-2303,Corporate,E-Commerce
+1303,CUST-2304,Consumer,E-Commerce
+1304,CUST-2305,Consumer,E-Commerce
+1305,CUST-2306,VIP,E-Commerce
+1306,CUST-2307,Consumer,E-Commerce
+1307,CUST-2308,Consumer,Retail Store
+1308,CUST-2309,Consumer,Retail Store
+1309,CUST-2310,VIP,Retail Store
+1310,CUST-2311,Consumer,E-Commerce
+1311,CUST-2312,Consumer,Retail Store
+1312,CUST-2313,Consumer,Retail Store
+1313,CUST-2314,Consumer,Retail Store
+1314,CUST-2315,Consumer,E-Commerce
+1315,CUST-2316,Consumer,E-Commerce
+1316,CUST-2317,Consumer,Retail Store
+1317,CUST-2318,VIP,Retail Store
+1318,CUST-2319,Consumer,Retail Store
+1319,CUST-2320,VIP,E-Commerce
+1320,CUST-2321,Consumer,Retail Store
+1321,CUST-2322,Corporate,E-Commerce
+1322,CUST-2323,Corporate,E-Commerce
+1323,CUST-2324,Corporate,E-Commerce
+1324,CUST-2325,Consumer,E-Commerce
+1325,CUST-2326,Corporate,Retail Store
+1326,CUST-2327,Consumer,E-Commerce
+1327,CUST-2328,Consumer,E-Commerce
+1328,CUST-2329,VIP,E-Commerce
+1329,CUST-2330,VIP,Retail Store
+1330,CUST-2331,Corporate,E-Commerce
+1331,CUST-2332,Corporate,Retail Store
+1332,CUST-2333,Corporate,E-Commerce
+1333,CUST-2334,Corporate,Retail Store
+1334,CUST-2335,Consumer,Retail Store
+1335,CUST-2336,Consumer,E-Commerce
+1336,CUST-2337,Corporate,E-Commerce
+1337,CUST-2338,Consumer,E-Commerce
+1338,CUST-2339,Consumer,Retail Store
+1339,CUST-2340,Consumer,Retail Store
+1340,CUST-2341,Consumer,Retail Store
+1341,CUST-2342,Corporate,Retail Store
+1342,CUST-2343,Corporate,Retail Store
+1343,CUST-2344,Corporate,Retail Store
+1344,CUST-2345,Corporate,E-Commerce
+1345,CUST-2346,Consumer,Retail Store
+1346,CUST-2347,Consumer,E-Commerce
+1347,CUST-2348,Corporate,Retail Store
+1348,CUST-2349,Consumer,E-Commerce
+1349,CUST-2350,Corporate,Retail Store
+1350,CUST-2351,Consumer,E-Commerce
+1351,CUST-2352,Consumer,Retail Store
+1352,CUST-2353,Consumer,E-Commerce
+1353,CUST-2354,Consumer,E-Commerce
+1354,CUST-2355,Consumer,Retail Store
+1355,CUST-2356,Consumer,E-Commerce
+1356,CUST-2357,VIP,Retail Store
+1357,CUST-2358,Consumer,E-Commerce
+1358,CUST-2359,Corporate,E-Commerce
+1359,CUST-2360,Consumer,E-Commerce
+1360,CUST-2361,Corporate,E-Commerce
+1361,CUST-2362,VIP,E-Commerce
+1362,CUST-2363,VIP,E-Commerce
+1363,CUST-2364,Consumer,Retail Store
+1364,CUST-2365,Consumer,Retail Store
+1365,CUST-2366,Corporate,E-Commerce
+1366,CUST-2367,Unknown,Retail Store
+1367,CUST-2368,Corporate,E-Commerce
+1368,CUST-2369,Consumer,Retail Store
+1369,CUST-2370,Consumer,Retail Store
+1370,CUST-2371,Consumer,E-Commerce
+1371,CUST-2372,VIP,E-Commerce
+1372,CUST-2373,VIP,E-Commerce
+1373,CUST-2374,VIP,Retail Store
+1374,CUST-2375,Corporate,E-Commerce
+1375,CUST-2376,Corporate,E-Commerce
+1376,CUST-2377,Corporate,Retail Store
+1377,CUST-2378,Corporate,E-Commerce
+1378,CUST-2379,Corporate,E-Commerce
+1379,CUST-2380,VIP,E-Commerce
+1380,CUST-2381,Corporate,E-Commerce
+1381,CUST-2382,Corporate,E-Commerce
+1382,CUST-2383,Consumer,Retail Store
+1383,CUST-2384,Consumer,Retail Store
+1384,CUST-2385,VIP,Retail Store
+1385,CUST-2386,Corporate,E-Commerce
+1386,CUST-2387,Consumer,Retail Store
+1387,CUST-2388,VIP,Retail Store
+1388,CUST-2389,VIP,E-Commerce
+1389,CUST-2390,Corporate,Retail Store
+1390,CUST-2391,VIP,Retail Store
+1391,CUST-2392,Consumer,E-Commerce
+1392,CUST-2393,Consumer,E-Commerce
+1393,CUST-2394,Consumer,E-Commerce
+1394,CUST-2395,Consumer,E-Commerce
+1395,CUST-2396,VIP,Retail Store
+1396,CUST-2397,Consumer,E-Commerce
+1397,CUST-2398,VIP,E-Commerce
+1398,CUST-2399,Consumer,Retail Store
+1399,CUST-2400,VIP,Retail Store
+1400,CUST-2401,Corporate,Retail Store
+1401,CUST-2402,Consumer,Retail Store
+1402,CUST-2403,Consumer,E-Commerce
+1403,CUST-2404,Consumer,E-Commerce
+1404,CUST-2405,Consumer,E-Commerce
+1405,CUST-2406,Consumer,Retail Store
+1406,CUST-2407,VIP,E-Commerce
+1407,CUST-2408,Consumer,E-Commerce
+1408,CUST-2409,Consumer,E-Commerce
+1409,CUST-2410,Consumer,Retail Store
+1410,CUST-2411,Consumer,Retail Store
+1411,CUST-2412,Consumer,Retail Store
+1412,CUST-2413,Consumer,Retail Store
+1413,CUST-2414,Consumer,Retail Store
+1414,CUST-2415,Consumer,E-Commerce
+1415,CUST-2416,Consumer,E-Commerce
+1416,CUST-2417,Consumer,Retail Store
+1417,CUST-2418,VIP,Retail Store
+1418,CUST-2419,Corporate,E-Commerce
+1419,CUST-2420,Consumer,E-Commerce
+1420,CUST-2421,VIP,E-Commerce
+1421,CUST-2422,Consumer,E-Commerce
+1422,CUST-2423,Corporate,E-Commerce
+1423,CUST-2424,Consumer,Retail Store
+1424,CUST-2425,Consumer,E-Commerce
+1425,CUST-2426,Consumer,E-Commerce
+1426,CUST-2427,Consumer,E-Commerce
+1427,CUST-2428,Consumer,E-Commerce
+1428,CUST-2429,VIP,E-Commerce
+1429,CUST-2430,Consumer,Retail Store
+1430,CUST-2431,Consumer,E-Commerce
+1431,CUST-2432,Consumer,E-Commerce
+1432,CUST-2433,Consumer,E-Commerce
+1433,CUST-2434,Corporate,E-Commerce
+1434,CUST-2435,Consumer,Retail Store
+1435,CUST-2436,Consumer,Retail Store
+1436,CUST-2437,Corporate,Retail Store
+1437,CUST-2438,VIP,E-Commerce
+1438,CUST-2439,Consumer,Retail Store
+1439,CUST-2440,Consumer,Retail Store
+1440,CUST-2441,Consumer,E-Commerce
+1441,CUST-2442,VIP,E-Commerce
+1442,CUST-2443,Corporate,E-Commerce
+1443,CUST-2444,Consumer,E-Commerce
+1444,CUST-2445,VIP,Retail Store
+1445,CUST-2446,Consumer,Retail Store
+1446,CUST-2447,Consumer,E-Commerce
+1447,CUST-2448,VIP,E-Commerce
+1448,CUST-2449,Consumer,Retail Store
+1449,CUST-2450,Corporate,E-Commerce
+1450,CUST-2451,Corporate,Retail Store
+1451,CUST-2452,Corporate,E-Commerce
+1452,CUST-2453,Consumer,E-Commerce
+1453,CUST-2454,VIP,E-Commerce
+1454,CUST-2455,Corporate,E-Commerce
+1455,CUST-2456,Consumer,Retail Store
+1456,CUST-2457,Corporate,Retail Store
+1457,CUST-2458,VIP,Retail Store
+1458,CUST-2459,Consumer,Retail Store
+1459,CUST-2460,Corporate,E-Commerce
+1460,CUST-2461,Corporate,Retail Store
+1461,CUST-2462,Consumer,Retail Store
+1462,CUST-2463,Consumer,Retail Store
+1463,CUST-2464,VIP,E-Commerce
+1464,CUST-2465,Consumer,E-Commerce
+1465,CUST-2466,Corporate,E-Commerce
+1466,CUST-2467,Consumer,E-Commerce
+1467,CUST-2468,Consumer,Retail Store
+1468,CUST-2469,Consumer,E-Commerce
+1469,CUST-2470,Consumer,E-Commerce
+1470,CUST-2471,Corporate,Retail Store
+1471,CUST-2472,Consumer,Retail Store
+1472,CUST-2473,Consumer,E-Commerce
+1473,CUST-2474,Consumer,E-Commerce
+1474,CUST-2475,Corporate,Retail Store
+1475,CUST-2476,Consumer,E-Commerce
+1476,CUST-2477,Corporate,E-Commerce
+1477,CUST-2478,Consumer,Retail Store
+1478,CUST-2479,Consumer,E-Commerce
+1479,CUST-2480,Consumer,E-Commerce
+1480,CUST-2481,Corporate,Retail Store
+1481,CUST-2482,Consumer,Retail Store
+1482,CUST-2483,Consumer,Retail Store
+1483,CUST-2484,Corporate,Retail Store
+1484,CUST-2485,VIP,E-Commerce
+1485,CUST-2486,Corporate,E-Commerce
+1486,CUST-2487,Consumer,Retail Store
+1487,CUST-2488,VIP,E-Commerce
+1488,CUST-2489,VIP,E-Commerce
+1489,CUST-2490,VIP,Retail Store
+1490,CUST-2491,Consumer,Retail Store
+1491,CUST-2492,Consumer,Retail Store
+1492,CUST-2493,Corporate,E-Commerce
+1493,CUST-2494,Consumer,Retail Store
+1494,CUST-2495,Consumer,E-Commerce
+1495,CUST-2496,Consumer,E-Commerce
+1496,CUST-2497,Corporate,Retail Store
+1497,CUST-2498,Corporate,Retail Store
+1498,CUST-2499,Consumer,E-Commerce
+1499,CUST-2500,Consumer,E-Commerce
+1500,CUST-2501,Corporate,Retail Store
+1501,CUST-2502,VIP,E-Commerce
+1502,CUST-2503,Consumer,Retail Store
+1503,CUST-2504,Consumer,Retail Store
+1504,CUST-2505,Consumer,Retail Store
+1505,CUST-2506,Consumer,E-Commerce
+1506,CUST-2507,Consumer,E-Commerce
+1507,CUST-2508,Consumer,Retail Store
+1508,CUST-2509,Consumer,E-Commerce
+1509,CUST-2510,Consumer,Retail Store
+1510,CUST-2511,Consumer,Retail Store
+1511,CUST-2512,Corporate,Retail Store
+1512,CUST-2513,Consumer,Retail Store
+1513,CUST-2514,VIP,E-Commerce
+1514,CUST-2515,Consumer,Retail Store
+1515,CUST-2516,Corporate,E-Commerce
+1516,CUST-2517,Corporate,E-Commerce
+1517,CUST-2518,Consumer,E-Commerce
+1518,CUST-2519,VIP,E-Commerce
+1519,CUST-2520,Consumer,Retail Store
+1520,CUST-2521,Consumer,E-Commerce
+1521,CUST-2522,VIP,E-Commerce
+1522,CUST-2523,Consumer,Retail Store
+1523,CUST-2524,Consumer,Retail Store
+1524,CUST-2525,Consumer,E-Commerce
+1525,CUST-2526,Consumer,E-Commerce
+1526,CUST-2527,Consumer,Retail Store
+1527,CUST-2528,VIP,E-Commerce
+1528,CUST-2529,Corporate,Retail Store
+1529,CUST-2530,Consumer,Retail Store
+1530,CUST-2531,Consumer,E-Commerce
+1531,CUST-2532,Corporate,E-Commerce
+1532,CUST-2533,Corporate,E-Commerce
+1533,CUST-2534,Corporate,E-Commerce
+1534,CUST-2535,Corporate,Retail Store
+1535,CUST-2536,Consumer,E-Commerce
+1536,CUST-2537,Consumer,E-Commerce
+1537,CUST-2538,Corporate,Retail Store
+1538,CUST-2539,VIP,Retail Store
+1539,CUST-2540,Consumer,Retail Store
+1540,CUST-2541,Corporate,E-Commerce
+1541,CUST-2542,Consumer,E-Commerce
+1542,CUST-2543,Corporate,E-Commerce
+1543,CUST-2544,Corporate,E-Commerce
+1544,CUST-2545,VIP,E-Commerce
+1545,CUST-2546,Consumer,E-Commerce
+1546,CUST-2547,Corporate,E-Commerce
+1547,CUST-2548,VIP,E-Commerce
+1548,CUST-2549,Consumer,E-Commerce
+1549,CUST-2550,Consumer,Retail Store
+1550,CUST-2551,Consumer,E-Commerce
+1551,CUST-2552,Consumer,E-Commerce
+1552,CUST-2553,Consumer,Retail Store
+1553,CUST-2554,VIP,E-Commerce
+1554,CUST-2555,Consumer,Retail Store
+1555,CUST-2556,Consumer,Retail Store
+1556,CUST-2557,Corporate,Retail Store
+1557,CUST-2558,Corporate,E-Commerce
+1558,CUST-2559,Consumer,Retail Store
+1559,CUST-2560,Consumer,Retail Store
+1560,CUST-2561,Consumer,Retail Store
+1561,CUST-2562,Consumer,E-Commerce
+1562,CUST-2563,Corporate,Retail Store
+1563,CUST-2564,VIP,Retail Store
+1564,CUST-2565,Consumer,Retail Store
+1565,CUST-2566,Consumer,E-Commerce
+1566,CUST-2567,VIP,E-Commerce
+1567,CUST-2568,Consumer,E-Commerce
+1568,CUST-2569,Consumer,Retail Store
+1569,CUST-2570,VIP,E-Commerce
+1570,CUST-2571,Consumer,Retail Store
+1571,CUST-2572,Consumer,E-Commerce
+1572,CUST-2573,Corporate,Retail Store
+1573,CUST-2574,Consumer,E-Commerce
+1574,CUST-2575,Consumer,E-Commerce
+1575,CUST-2576,VIP,Retail Store
+1576,CUST-2577,Consumer,Retail Store
+1577,CUST-2578,VIP,E-Commerce
+1578,CUST-2579,Corporate,Retail Store
+1579,CUST-2580,Corporate,E-Commerce
+1580,CUST-2581,Consumer,Retail Store
+1581,CUST-2582,VIP,Retail Store
+1582,CUST-2583,Consumer,E-Commerce
+1583,CUST-2584,Corporate,Retail Store
+1584,CUST-2585,Consumer,E-Commerce
+1585,CUST-2586,Consumer,E-Commerce
+1586,CUST-2587,Consumer,E-Commerce
+1587,CUST-2588,Consumer,Retail Store
+1588,CUST-2589,Consumer,E-Commerce
+1589,CUST-2590,Corporate,Retail Store
+1590,CUST-2591,Consumer,Retail Store
+1591,CUST-2592,VIP,E-Commerce
+1592,CUST-2593,Consumer,E-Commerce
+1593,CUST-2594,Corporate,E-Commerce
+1594,CUST-2595,Consumer,E-Commerce
+1595,CUST-2596,Consumer,Retail Store
+1596,CUST-2597,Consumer,Retail Store
+1597,CUST-2598,Consumer,E-Commerce
+1598,CUST-2599,Consumer,Retail Store
+1599,CUST-2600,Consumer,Retail Store
+1600,CUST-2601,Corporate,E-Commerce
+1601,CUST-2602,Consumer,E-Commerce
+1602,CUST-2603,Consumer,Retail Store
+1603,CUST-2604,Consumer,E-Commerce
+1604,CUST-2605,Consumer,Retail Store
+1605,CUST-2606,Corporate,E-Commerce
+1606,CUST-2607,VIP,Retail Store
+1607,CUST-2608,Consumer,E-Commerce
+1608,CUST-2609,Corporate,E-Commerce
+1609,CUST-2610,VIP,Retail Store
+1610,CUST-2611,Corporate,Retail Store
+1611,CUST-2612,Corporate,Retail Store
+1612,CUST-2613,Corporate,E-Commerce
+1613,CUST-2614,VIP,Retail Store
+1614,CUST-2615,Consumer,E-Commerce
+1615,CUST-2616,Corporate,E-Commerce
+1616,CUST-2617,Consumer,E-Commerce
+1617,CUST-2618,Consumer,E-Commerce
+1618,CUST-2619,Consumer,E-Commerce
+1619,CUST-2620,Corporate,Retail Store
+1620,CUST-2621,Corporate,E-Commerce
+1621,CUST-2622,Corporate,E-Commerce
+1622,CUST-2623,Consumer,E-Commerce
+1623,CUST-2624,Consumer,Retail Store
+1624,CUST-2625,Corporate,E-Commerce
+1625,CUST-2626,Consumer,E-Commerce
+1626,CUST-2627,Consumer,E-Commerce
+1627,CUST-2628,VIP,E-Commerce
+1628,CUST-2629,Consumer,Retail Store
+1629,CUST-2630,Consumer,Retail Store
+1630,CUST-2631,VIP,E-Commerce
+1631,CUST-2632,Consumer,E-Commerce
+1632,CUST-2633,Corporate,E-Commerce
+1633,CUST-2634,Consumer,Retail Store
+1634,CUST-2635,Unknown,E-Commerce
+1635,CUST-2636,Consumer,Retail Store
+1636,CUST-2637,Consumer,E-Commerce
+1637,CUST-2638,Corporate,E-Commerce
+1638,CUST-2639,Corporate,E-Commerce
+1639,CUST-2640,Corporate,E-Commerce
+1640,CUST-2641,VIP,E-Commerce
+1641,CUST-2642,Consumer,Retail Store
+1642,CUST-2643,Corporate,E-Commerce
+1643,CUST-2644,Consumer,E-Commerce
+1644,CUST-2645,Consumer,Retail Store
+1645,CUST-2646,VIP,Retail Store
+1646,CUST-2647,Corporate,E-Commerce
+1647,CUST-2648,Corporate,E-Commerce
+1648,CUST-2649,Consumer,E-Commerce
+1649,CUST-2650,Consumer,Retail Store
+1650,CUST-2651,Consumer,Retail Store
+1651,CUST-2652,Corporate,Retail Store
+1652,CUST-2653,Consumer,E-Commerce
+1653,CUST-2654,VIP,Retail Store
+1654,CUST-2655,VIP,E-Commerce
+1655,CUST-2656,Consumer,Retail Store
+1656,CUST-2657,Consumer,E-Commerce
+1657,CUST-2658,Consumer,Retail Store
+1658,CUST-2659,Consumer,Retail Store
+1659,CUST-2660,VIP,E-Commerce
+1660,CUST-2661,Consumer,Retail Store
+1661,CUST-2662,Corporate,Retail Store
+1662,CUST-2663,Consumer,Retail Store
+1663,CUST-2664,Consumer,E-Commerce
+1664,CUST-2665,Consumer,E-Commerce
+1665,CUST-2666,Consumer,E-Commerce
+1666,CUST-2667,Consumer,Retail Store
+1667,CUST-2668,Corporate,E-Commerce
+1668,CUST-2669,VIP,E-Commerce
+1669,CUST-2670,Consumer,Retail Store
+1670,CUST-2671,Corporate,Retail Store
+1671,CUST-2672,Corporate,Retail Store
+1672,CUST-2673,VIP,Retail Store
+1673,CUST-2674,Consumer,Retail Store
+1674,CUST-2675,Corporate,Retail Store
+1675,CUST-2676,Consumer,E-Commerce
+1676,CUST-2677,Consumer,E-Commerce
+1677,CUST-2678,Corporate,Retail Store
+1678,CUST-2679,Consumer,Retail Store
+1679,CUST-2680,Consumer,Retail Store
+1680,CUST-2681,Corporate,Retail Store
+1681,CUST-2682,Consumer,E-Commerce
+1682,CUST-2683,Consumer,Retail Store
+1683,CUST-2684,Consumer,E-Commerce
+1684,CUST-2685,Consumer,E-Commerce
+1685,CUST-2686,VIP,E-Commerce
+1686,CUST-2687,Consumer,Retail Store
+1687,CUST-2688,Consumer,Retail Store
+1688,CUST-2689,Consumer,E-Commerce
+1689,CUST-2690,Corporate,E-Commerce
+1690,CUST-2691,Consumer,E-Commerce
+1691,CUST-2692,VIP,Retail Store
+1692,CUST-2693,Corporate,Retail Store
+1693,CUST-2694,Consumer,Retail Store
+1694,CUST-2695,VIP,E-Commerce
+1695,CUST-2696,Consumer,Retail Store
+1696,CUST-2697,VIP,E-Commerce
+1697,CUST-2698,Corporate,E-Commerce
+1698,CUST-2699,Consumer,Retail Store
+1699,CUST-2700,Consumer,Retail Store
+1700,CUST-2701,Consumer,E-Commerce
+1701,CUST-2702,Consumer,E-Commerce
+1702,CUST-2703,Corporate,Retail Store
+1703,CUST-2704,Consumer,Retail Store
+1704,CUST-2705,Consumer,Retail Store
+1705,CUST-2706,Consumer,E-Commerce
+1706,CUST-2707,Consumer,Retail Store
+1707,CUST-2708,Consumer,Retail Store
+1708,CUST-2709,Corporate,E-Commerce
+1709,CUST-2710,Consumer,E-Commerce
+1710,CUST-2711,Consumer,E-Commerce
+1711,CUST-2712,VIP,E-Commerce
+1712,CUST-2713,Consumer,Retail Store
+1713,CUST-2714,Corporate,Retail Store
+1714,CUST-2715,VIP,E-Commerce
+1715,CUST-2716,Consumer,E-Commerce
+1716,CUST-2717,Corporate,Retail Store
+1717,CUST-2718,Consumer,Retail Store
+1718,CUST-2719,Consumer,Retail Store
+1719,CUST-2720,Consumer,Retail Store
+1720,CUST-2721,Corporate,E-Commerce
+1721,CUST-2722,Corporate,Retail Store
+1722,CUST-2723,Consumer,Retail Store
+1723,CUST-2724,VIP,E-Commerce
+1724,CUST-2725,Corporate,Retail Store
+1725,CUST-2726,VIP,E-Commerce
+1726,CUST-2727,Corporate,E-Commerce
+1727,CUST-2728,Corporate,E-Commerce
+1728,CUST-2729,Corporate,Retail Store
+1729,CUST-2730,Corporate,E-Commerce
+1730,CUST-2731,Consumer,Retail Store
+1731,CUST-2732,VIP,Retail Store
+1732,CUST-2733,Corporate,Retail Store
+1733,CUST-2734,Consumer,E-Commerce
+1734,CUST-2735,Consumer,E-Commerce
+1735,CUST-2736,VIP,Retail Store
+1736,CUST-2737,Consumer,Retail Store
+1737,CUST-2738,Consumer,E-Commerce
+1738,CUST-2739,Consumer,Retail Store
+1739,CUST-2740,Corporate,Retail Store
+1740,CUST-2741,Corporate,E-Commerce
+1741,CUST-2742,Corporate,E-Commerce
+1742,CUST-2743,Consumer,E-Commerce
+1743,CUST-2744,Consumer,E-Commerce
+1744,CUST-2745,VIP,Retail Store
+1745,CUST-2746,VIP,Retail Store
+1746,CUST-2747,Consumer,E-Commerce
+1747,CUST-2748,Consumer,E-Commerce
+1748,CUST-2749,Consumer,E-Commerce
+1749,CUST-2750,VIP,E-Commerce
+1750,CUST-2751,Consumer,Retail Store
+1751,CUST-2752,Consumer,E-Commerce
+1752,CUST-2753,Consumer,E-Commerce
+1753,CUST-2754,Corporate,E-Commerce
+1754,CUST-2755,Corporate,E-Commerce
+1755,CUST-2756,Consumer,Retail Store
+1756,CUST-2757,Corporate,Retail Store
+1757,CUST-2758,Corporate,E-Commerce
+1758,CUST-2759,Consumer,E-Commerce
+1759,CUST-2760,Corporate,E-Commerce
+1760,CUST-2761,VIP,E-Commerce
+1761,CUST-2762,Corporate,E-Commerce
+1762,CUST-2763,Consumer,Retail Store
+1763,CUST-2764,Consumer,E-Commerce
+1764,CUST-2765,Corporate,E-Commerce
+1765,CUST-2766,VIP,E-Commerce
+1766,CUST-2767,Consumer,E-Commerce
+1767,CUST-2768,Corporate,Retail Store
+1768,CUST-2769,Consumer,E-Commerce
+1769,CUST-2770,Corporate,Retail Store
+1770,CUST-2771,VIP,E-Commerce
+1771,CUST-2772,Consumer,Retail Store
+1772,CUST-2773,Consumer,Retail Store
+1773,CUST-2774,VIP,Retail Store
+1774,CUST-2775,Unknown,E-Commerce
+1775,CUST-2776,Consumer,E-Commerce
+1776,CUST-2777,VIP,E-Commerce
+1777,CUST-2778,Consumer,E-Commerce
+1778,CUST-2779,Unknown,E-Commerce
+1779,CUST-2780,VIP,E-Commerce
+1780,CUST-2781,Corporate,Retail Store
+1781,CUST-2782,VIP,Retail Store
+1782,CUST-2783,Consumer,E-Commerce
+1783,CUST-2784,Corporate,Retail Store
+1784,CUST-2785,Consumer,E-Commerce
+1785,CUST-2786,Corporate,Retail Store
+1786,CUST-2787,Corporate,E-Commerce
+1787,CUST-2788,Consumer,Retail Store
+1788,CUST-2789,Consumer,E-Commerce
+1789,CUST-2790,VIP,E-Commerce
+1790,CUST-2791,Consumer,E-Commerce
+1791,CUST-2792,Consumer,E-Commerce
+1792,CUST-2793,Corporate,Retail Store
+1793,CUST-2794,Consumer,Retail Store
+1794,CUST-2795,Consumer,E-Commerce
+1795,CUST-2796,Consumer,Retail Store
+1796,CUST-2797,Corporate,Retail Store
+1797,CUST-2798,Consumer,Retail Store
+1798,CUST-2799,Consumer,E-Commerce
+1799,CUST-2800,Corporate,Retail Store
+1800,CUST-UNKNOWN,Corporate,Retail Store

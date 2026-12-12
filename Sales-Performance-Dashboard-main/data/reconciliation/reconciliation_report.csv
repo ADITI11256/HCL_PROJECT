@@ -1,0 +1,6 @@
+metric,csv_value,oracle_value,powerbi_value,max_abs_diff,max_variance_pct,tolerance_pct,status
+total_net_sales,7684421.85,7684421.85,7684421.85,0.0,0.0,0.1,PASS
+total_gross_sales,8125503.0,8125503.0,8125503.0,0.0,0.0,0.1,PASS
+total_gross_profit,3016713.85,3016713.85,3016713.85,0.0,0.0,0.1,PASS
+total_completed_orders,10837.0,10837.0,10837.0,0.0,0.0,0.1,PASS
+total_net_units_sold,29429.0,29429.0,29429.0,0.0,0.0,0.1,PASS
