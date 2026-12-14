@@ -9,4 +9,10 @@ python-dotenv>=1.0.1
 pytest>=8.2.0
 jupyter>=1.0.0
 nbformat>=5.10.4
-
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+seaborn
+openpyxl
